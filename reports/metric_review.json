@@ -1,0 +1,35 @@
+{
+  "respondents": 630,
+  "age": {
+    "valid_responses": 630,
+    "mean": 29.866666666666667,
+    "median": 28.0
+  },
+  "salary_satisfaction_0_to_10": {
+    "valid_responses": 623,
+    "mean": 4.269662921348314,
+    "median": 4.0
+  },
+  "work_life_satisfaction_0_to_10": {
+    "valid_responses": 620,
+    "mean": 5.741935483870968,
+    "median": 6.0
+  },
+  "original_salary_proxy_thousand_usd": {
+    "valid_responses": 630,
+    "mean": 53.903174603174605,
+    "definition": "Closed-band midpoints; open-ended 225k+ band coded as 225. Not an observed mean salary."
+  },
+  "closed_band_midpoint_thousand_usd": {
+    "valid_responses": 628,
+    "mean": 53.35828025477707,
+    "excluded_open_ended_responses": 2,
+    "definition": "Mean of salary-band midpoint proxies after excluding open-ended bands. Still not exact salary."
+  },
+  "privacy": "Aggregate outputs only; respondent identifiers, emails and individual attributes are not exported.",
+  "source_sha256": "9b2e828d026aff400c912a32e540226a0fcfb81ff4b0f7e69d9579b091ad1192",
+  "report_pages": 1,
+  "visual_objects": 9,
+  "explicit_dax_measures": 0,
+  "verification": "Embedded model and report metadata inspected; native Desktop rendering and refresh not verified."
+}

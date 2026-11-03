@@ -1,0 +1,34 @@
+// Proposed measures for the existing table. Apply and verify in Power BI Desktop.
+// Source column spelling is preserved because it identifies the existing model.
+
+Respondents = DISTINCTCOUNT('Data Professional Survey'[Unique ID])
+
+Mean Age = AVERAGE('Data Professional Survey'[Q10 - Current Age])
+
+Age Responses = COUNT('Data Professional Survey'[Q10 - Current Age])
+
+Mean Salary Satisfaction =
+    AVERAGE('Data Professional Survey'[Q6 - How Happy are you in your Current Position with the following? (Salary)])
+
+Salary Satisfaction Responses =
+    COUNT('Data Professional Survey'[Q6 - How Happy are you in your Current Position with the following? (Salary)])
+
+Mean Work Life Satisfaction =
+    AVERAGE('Data Professional Survey'[Q6 - How Happy are you in your Current Position with the following? (Work/Life Balance)])
+
+Work Life Responses =
+    COUNT('Data Professional Survey'[Q6 - How Happy are you in your Current Position with the following? (Work/Life Balance)])
+
+Scale Minimum = 0
+
+Scale Maximum = 10
+
+Mean Closed Band Midpoint K =
+    AVERAGEX(
+        FILTER(
+            'Data Professional Survey',
+            NOT ISBLANK('Data Professional Survey'[Q3 - Current Yearly Salary (in USD)])
+                && 'Data Professional Survey'[Q3 - Current Yearly Salary (in USD)] <> "225k+"
+        ),
+        'Data Professional Survey'[Average Salery]
+    )
